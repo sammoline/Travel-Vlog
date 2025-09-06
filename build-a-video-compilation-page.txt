@@ -1,0 +1,61 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Video Compilation Page</title>
+</head>
+
+<body>
+  <main>
+    <h1>My Favorite Travel Vlogs</h1>
+    <p>Welcome to my video compilation page! Here are some of my favorite travel vlogs showcasing different destinations and cultures from around the world.</p>
+
+    <section>
+      <h2>Exploring Rome</h2>
+      <p>Take a journey through the ancient streets of Rome and explore the Colosseum, Roman Forum, and more.</p>
+      <iframe 
+        src="https://www.youtube.com/embed/5Mqk0eJQ2Fg" 
+        title="Rome Travel Vlog" 
+        width="560" 
+        height="315" 
+        frameborder="0" 
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <section>
+      <h2>Adventures in the Alps</h2>
+      <p>Join me on a breathtaking adventure through the snowy peaks and valleys of the Swiss Alps.</p>
+      <iframe 
+        src="https://www.youtube.com/embed/Y8Tko2YC5hA" 
+        title="Alps Travel Vlog" 
+        width="560" 
+        height="315" 
+        frameborder="0" 
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <section>
+      <h2>Relaxing by the Sea</h2>
+      <p>Enjoy a calming seaside escape with the sound of waves and beautiful coastal scenery.</p>
+      <iframe 
+        src="https://www.youtube.com/embed/TB0OHRXtyD8" 
+        title="Seaside Travel Vlog" 
+        width="560" 
+        height="315" 
+        frameborder="0" 
+        allowfullscreen>
+      </iframe>
+    </section>
+  </main>
+</body>
+
+</html>
+
+
+** end of index.html **
+
